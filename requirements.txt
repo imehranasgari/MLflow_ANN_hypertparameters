@@ -1,0 +1,12 @@
+numpy
+ipykernel
+mlflow==2.16.2
+uv
+pandas
+matplotlib
+scikit-learn
+tensorflow
+tensorflow-datasets
+hyperopt
+setuptools 
+wheel
